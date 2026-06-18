@@ -15,4 +15,7 @@ function toggle() {
     id = (id + 1) % 2;
     var temp = users[id];
     console.log(temp);
+    document.getElementById("john-image").src = temp.image;
+    document.getElementById("john-name").innerText = temp.name;
+    document.getElementById("john-gender").innerText = temp.gender;
 }
